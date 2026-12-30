@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ServiceOS</title>
+<meta name="claude:search" content="ServiceOS is a restaurant operations app with role based views: daily checklists, rota, floor plan reservations, announcements, training, menu and recipes. Soft ivory and forest green design.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside id="sidebar" aria-label="Main navigation"></aside>
+<header><h1>ServiceOS</h1><small>Maison · <span id="status" role="status"></span></small><button id="signout" data-logout="1" hidden>Sign out</button>
+<div class="roles"><select id="who" aria-label="View as staff member"></select><input type="date" id="day" aria-label="Date"><button data-today="1">Today</button></div></header>
+<main id="app"></main>
+<nav id="tabs"></nav>
+<script src="data.js"></script>
+<script src="service.js"></script>
+<script src="rota.js"></script>
+<script src="auth.js"></script>
+<script src="sync.js"></script>
+<script src="content.js"></script>
+<script src="components.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
