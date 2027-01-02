@@ -1,7 +1,8 @@
 // Menu, recipes, SOPs and checklists come from Supabase, only for signed-in staff.
 let contentMsg="",contentBusy=false;
+const BANK=[];
 const hasContent=()=>P.length>0&&X.M.length>0&&Object.keys(D).length>0;
-function fillContent(c){if(c.P)P.splice(0,P.length,...c.P);if(c.X)Object.assign(X,c.X);if(c.D)Object.assign(D,c.D)}
+function fillContent(c){if(c.P)P.splice(0,P.length,...c.P);if(c.X)Object.assign(X,c.X);if(c.D)Object.assign(D,c.D);if(c.B)BANK.splice(0,BANK.length,...c.B)}
 // Saved copy on this phone, so it opens quickly and works offline
 function cachedContent(){try{return JSON.parse(localStorage.serviceos_content)}catch(e){}}
 async function loadContent(){if(!SESSION||contentBusy)return;contentBusy=true;

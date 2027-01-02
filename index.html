@@ -5,22 +5,38 @@
 <title>ServiceOS</title>
 <meta name="claude:search" content="ServiceOS is a restaurant operations app with role based views: daily checklists, rota, floor plan reservations, announcements, training, menu and recipes. Soft ivory and forest green design.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=202701023">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-title" content="ServiceOS">
+<meta name="theme-color" content="#f8f5ef">
 </head>
 <body>
 <aside id="sidebar" aria-label="Main navigation"></aside>
-<header><h1>ServiceOS</h1><small>Maison · <span id="status" role="status"></span></small><button id="signout" data-logout="1" hidden>Sign out</button>
+<header><h1>ServiceOS</h1><small id="status" role="status"></small><button id="signout" data-logout="1" hidden>Sign out</button>
 <div class="roles"><select id="who" aria-label="View as staff member"></select><input type="date" id="day" aria-label="Date"><button data-today="1">Today</button></div></header>
 <main id="app"></main>
 <nav id="tabs"></nav>
-<script src="data.js"></script>
-<script src="service.js"></script>
-<script src="rota.js"></script>
-<script src="auth.js"></script>
-<script src="sync.js"></script>
-<script src="content.js"></script>
-<script src="attendance.js"></script>
-<script src="components.js"></script>
-<script src="app.js"></script>
+<script src="data.js?v=202701023"></script>
+<script src="service.js?v=202701023"></script>
+<script src="rota.js?v=202701023"></script>
+<script src="auth.js?v=202701023"></script>
+<script src="sync.js?v=202701023"></script>
+<script src="content.js?v=202701023"></script>
+<script src="attendance.js?v=202701023"></script>
+<script src="reports.js?v=202701023"></script>
+<script src="leave.js?v=202701023"></script>
+<script src="account.js?v=202701023"></script>
+<script src="alerts.js?v=202701023"></script>
+<script src="help.js?v=202701023"></script>
+<script src="editor.js?v=202701023"></script>
+<script src="backup.js?v=202701023"></script>
+<script src="features.js?v=202701023"></script>
+<script src="summary.js?v=202701023"></script>
+<script src="play.js?v=202701023"></script>
+<script src="myshift.js?v=202701023"></script>
+<script src="components.js?v=202701023"></script>
+<script src="app.js?v=202701023"></script>
 </body>
 </html>
